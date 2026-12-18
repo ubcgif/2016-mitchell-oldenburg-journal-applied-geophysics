@@ -43,9 +43,8 @@ project:
   thumbnail: thumbnail.png
   numbering:
     headings: true
+  downloads:
+    - title: pdf
+      url: JAG_Proof_FinalDraft.pdf
 site:
   template: article-theme
-  actions:
-    - title: pdf
-      url: JAG_Proof_FinalDraft.png
-      static: true
